@@ -12,16 +12,9 @@
 ---
 
 ### 🛠️ Skills & Tools
-
-**Networking & Infrastructure:**
-![Cisco](https://shields.io)
-![MikroTik](https://shields.io)
-![Linux](https://shields.io)
-
-**Security & Recon:**
-![Burp Suite](https://shields.io)
-![Wireshark](https://shields.io)
-![TryHackMe](https://shields.io)
+* **Networking & Infrastructure:** `Cisco (CCNA)` • `MikroTik (MTCNA)` • `Linux` • `GNS3` • `VirtualBox`
+* **Security & Recon:** `Nmap` • `Burp Suite` • `Wireshark` • `Shodan` • `OSINT` • `Enum4linux`
+* **Platforms:** `TryHackMe` • `Hack The Box`
 
 ---
 
@@ -30,7 +23,7 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Activity
 <p align="center">
-  <img src="https://vercel.app" alt="GitHub Stats" />
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
 </p>
