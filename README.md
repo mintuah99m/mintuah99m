@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Md. Syful Haque 👋</h1>
+<h1 align="center">Hi There, I'm Md. Syful Haque 👋</h1>
 <h3 align="center">Cybersecurity Practitioner | Network & Security Enthusiast</h3>
 
 ---
