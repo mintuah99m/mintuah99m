@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Md. Syful Haque 👋</h1>
+<h3 align="center">Cybersecurity Practitioner | Network & Security Enthusiast</h3>
 
-<!--
-**mintuah99m/mintuah99m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛡️ About Me
+- 🔭 Currently practicing **Penetration Testing**, **Digital Forensics**, and **CTF Challenges** on TryHackMe.
+- 🌐 Certified in **CCNA** and **MTCNA** (Cisco & MikroTik Networking).
+- 💻 Organizing cybersecurity scripts, commands, and detailed room writeups.
+- 🎯 Focused on continuous learning and building practical security solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Skills & Tools
+
+**Networking & Infrastructure:**
+![Cisco](https://shields.io)
+![MikroTik](https://shields.io)
+![Linux](https://shields.io)
+
+**Security & Recon:**
+![Burp Suite](https://shields.io)
+![Wireshark](https://shields.io)
+![TryHackMe](https://shields.io)
+
+---
+
+### 📂 Featured Repositories
+* 🔍 **[TryHackMe-Writeups](https://github.com)** — Step-by-step walkthroughs, methodology, and Proof of Concept (PoC) documentation.
+
+---
+
+### 📊 GitHub Analytics
+<p align="center">
+  <img src="https://vercel.app" alt="GitHub Stats" />
+</p>
